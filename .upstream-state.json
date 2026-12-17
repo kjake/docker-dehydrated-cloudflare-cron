@@ -2,8 +2,8 @@
   "dehydrated_revision": "48866b0e85b474e3971d6425a14212608c355c1c",
   "hook_revision": "2c0cfa36b1eab162798f282f34359c273e708000",
   "base_digest": "sha256:349d1adbd25aa286f696c7b98fecf82e61949dffb6bc10f408958125ef678464",
-  "packages_digest": "fdc5768b5a6e",
+  "packages_digest": "8629ce99b38d",
   "python_version": "3.13",
-  "state_key": "133f7dd2b310",
-  "updated": "2026-12-17T03:55:32Z"
+  "state_key": "e73651dd7fb4",
+  "updated": "2026-12-17T17:27:58Z"
 }
